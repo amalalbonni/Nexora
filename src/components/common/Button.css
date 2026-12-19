@@ -1,0 +1,144 @@
+
+.custom-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border: 1px solid transparent;
+  border-radius: 50px;
+  background: transparent;
+  color: var(--color-primary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+
+  transition: border-color 0.4s ease 0.12s;
+}
+
+/* Indicator */
+.button-indicator {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-primary);
+
+  transition:
+    width 0.4s ease,
+    height 0.4s ease,
+    background-color 0.3s ease;
+}
+
+.button-indicator svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+  color: #ffffff;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-4px);
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.3s ease,
+    visibility 0s linear 0.3s;
+}
+
+/* Label */
+.button-label-wrap {
+  position: relative;
+  display: inline-flex;
+  padding-bottom: 5px;
+}
+
+.button-label {
+  white-space: nowrap;
+}
+
+/* Underline */
+.button-underline {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+
+  transition: width 0.3s ease;
+}
+
+/* Hover */
+.custom-button:hover {
+  border-color: var(--color-primary);
+}
+
+.custom-button:hover .button-underline {
+  width: 0;
+}
+
+.custom-button:hover .button-indicator {
+  width: 28px;
+  height: 28px;
+}
+
+.custom-button:hover .button-indicator svg {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+
+  transition:
+    opacity 0.3s ease 0.18s,
+    transform 0.35s ease 0.18s,
+    visibility 0s;
+}
+
+/* Focus */
+.custom-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.custom-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+/* Button variants */
+
+.button-primary {
+  color: var(--color-primary);
+}
+
+.button-outline {
+  color: var(--color-primary);
+}
+
+/* For dark backgrounds */
+
+.button-light {
+  color: #ffffff;
+}
+
+.button-light .button-indicator {
+  background: #ffffff;
+}
+
+.button-light .button-indicator svg {
+  color: var(--color-primary);
+}
+
+.button-light:hover {
+  border-color: #ffffff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-button,
+  .custom-button * {
+    transition: none !important;
+  }
+}

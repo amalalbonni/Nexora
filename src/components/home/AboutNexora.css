@@ -1,0 +1,213 @@
+
+/* ==============================
+   ABOUT NEXORA
+============================== */
+
+.about-nexora {
+  width: 100%;
+  padding: 110px 7% 120px;
+  overflow: clip;
+  background: #ffffff;
+}
+
+.about-nexora-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* ==============================
+   SECTION INTRODUCTION
+============================== */
+
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 850px;
+  margin: 0 auto 75px;
+  text-align: center;
+}
+
+.about-eyebrow {
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-title {
+  margin: 16px 0 18px;
+  color: var(--color-text);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.about-description {
+  max-width: 700px;
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ==============================
+   BRAND VALUES
+============================== */
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.about-value {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 14px;
+  transition: transform 0.35s ease;
+}
+
+.about-value:hover {
+  transform: translateY(-7px);
+}
+
+/* Icons */
+
+.about-value-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(0, 67, 254, 0.1);
+  border-radius: 22px;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.about-value:hover .about-value-icon {
+  background: var(--color-primary);
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Content */
+
+.about-value-number {
+  margin-bottom: 8px;
+  color: #91a2bd;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.about-value h3 {
+  margin: 0 0 10px;
+  color: var(--color-text);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.about-value p {
+  max-width: 240px;
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 950px) {
+  .about-values {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 20px;
+  }
+
+  .about-intro {
+    margin-bottom: 55px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 600px) {
+  .about-nexora {
+    padding: 80px 5% 90px;
+  }
+
+  .about-intro {
+    margin-bottom: 40px;
+  }
+
+  .about-eyebrow {
+    font-size: 11px;
+  }
+
+  .about-title {
+    margin: 14px 0;
+    font-size: clamp(27px, 7vw, 34px);
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+  }
+
+  .about-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-values {
+    gap: 18px 10px;
+  }
+
+  .about-value {
+    padding: 15px 8px;
+  }
+
+  .about-value-icon {
+    width: 62px;
+    height: 62px;
+    margin-bottom: 15px;
+    border-radius: 18px;
+  }
+
+  .about-value-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .about-value h3 {
+    font-size: 18px;
+  }
+
+  .about-value p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-nexora *,
+  .about-nexora *::before,
+  .about-nexora *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

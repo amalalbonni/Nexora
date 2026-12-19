@@ -1,0 +1,59 @@
+
+.course-filters {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 16px;
+  width: 100%;
+}
+
+.course-search,
+.course-category-filter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 0 20px;
+  border: 1px solid rgba(16, 42, 86, 0.1);
+  border-radius: 15px;
+  background: #ffffff;
+  color: #64748B;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-search:focus-within,
+.course-category-filter:focus-within {
+  border-color: #0043FE;
+  box-shadow: 0 0 0 3px rgba(0, 67, 254, 0.08);
+}
+
+.course-search input,
+.course-category-filter select {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #102A56;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.course-search input::placeholder {
+  color: #94A3B8;
+}
+
+.course-category-filter select {
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .course-filters {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .course-filters * {
+    transition: none;
+  }
+}

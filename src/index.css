@@ -1,0 +1,44 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+
+/* =========================
+   DESIGN SYSTEM - COLORS
+========================= */
+
+:root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  --color-text: #102A56;
+  --color-background: #F4F6FA;
+  --color-primary: #0043FE;
+  --color-secondary: #E6F0FF;
+  --color-accent: #102A56;
+}
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  min-height: 100vh;
+  background-color: var(--color-background);
+color: var(--color-text);
+  font-family: "Tajawal", sans-serif;
+}

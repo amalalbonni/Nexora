@@ -1,0 +1,44 @@
+
+.course-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #64748B;
+}
+
+.course-sort label {
+  flex-shrink: 0;
+  color: #102A56;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.course-sort select {
+  max-width: 220px;
+  padding: 10px 12px;
+  border: 1px solid rgba(16, 42, 86, 0.12);
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #102A56;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.course-sort select:focus {
+  border-color: #0043FE;
+}
+
+@media (max-width: 480px) {
+  .course-sort {
+    flex-wrap: wrap;
+  }
+
+  .course-sort select {
+    max-width: 100%;
+    flex: 1;
+  }
+}
+

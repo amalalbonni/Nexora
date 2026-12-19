@@ -1,0 +1,128 @@
+
+.not-found-page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 130px 7% 80px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(0, 67, 254, 0.09),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(0, 67, 254, 0.07),
+      transparent 28%
+    ),
+    var(--color-background);
+}
+
+.not-found-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  text-align: center;
+}
+
+.not-found-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.not-found-content h1 {
+  margin: 0;
+  color: var(--color-primary);
+  font-size: clamp(110px, 20vw, 190px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -10px;
+  text-shadow: 0 15px 35px rgba(0, 67, 254, 0.12);
+}
+
+.not-found-content h2 {
+  margin: 18px 0 12px;
+  color: var(--color-text);
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: 800;
+}
+
+.not-found-content p {
+  max-width: 480px;
+  margin: 0 auto 30px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.not-found-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 15px 25px;
+  border: 1px solid var(--color-primary);
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 67, 254, 0.18);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.not-found-button:hover {
+  transform: translateY(-4px);
+  background: #102a56;
+  border-color: #102a56;
+  box-shadow: 0 15px 30px rgba(16, 42, 86, 0.2);
+}
+
+.not-found-decoration {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  pointer-events: none;
+  opacity: 0.025;
+  color: var(--color-primary);
+  font-size: clamp(180px, 30vw, 380px);
+  font-weight: 900;
+  user-select: none;
+}
+
+@media (max-width: 600px) {
+  .not-found-page {
+    padding: 120px 22px 65px;
+  }
+
+  .not-found-content h1 {
+    letter-spacing: -5px;
+  }
+
+  .not-found-content p {
+    font-size: 14px;
+  }
+
+  .not-found-button {
+    padding: 14px 20px;
+  }
+
+  .not-found-decoration {
+    display: none;
+  }
+}
