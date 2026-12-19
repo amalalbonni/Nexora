@@ -10,6 +10,31 @@ Nexora is a modern, responsive e-learning platform designed to help learners dis
 
 [View Source Code](https://github.com/amalalbonni/Nexora)
 
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home%20page%20full%20screenshots.png)
+
+### Home Page with Navbar
+![Home Page with Navbar](screenshots/home%20page%20with%20navbar.jpeg)
+
+### Featured Courses
+![Featured Courses](screenshots/Screenshot%20for%20FeaturedCourses.jpeg)
+
+### Remaining Homepage Sections
+![Homepage Sections](screenshots/The%20remaining%20sections%20for%20the%20homepage.jpeg)
+
+### Courses Page
+![Courses Page](screenshots/courses%20page%20full%20screenshots.png)
+
+### Course Details
+![Course Details](screenshots/courses%20detalise%20full%20screenshots.png)
+
+### About Page
+![About Page](screenshots/About%20page%20full%20screenshots.png)
+
+### Footer
+![Footer](screenshots/footer.jpeg)
 ## ✨ Features
 
 - Responsive design for desktop, tablet, and mobile.
