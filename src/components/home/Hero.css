@@ -393,7 +393,7 @@
   .hero-visual {
     position: relative;
     width: 100%;
-    height: 700px;
+    height:820px;
     flex: none;
     transform: none;
   }
@@ -412,33 +412,33 @@
 
   .info-card {
     z-index: 2;
-    max-width: 42%;
-    padding: 12px;
+    max-width: 44%;
+    padding: 10px;
   }
 
   .card-left-top {
-    top: 2%;
+    top: 0;
     left: 0;
   }
 
   .card-left-middle {
-    top: 37%;
+    top: 35%;
     left: 0;
   }
 
   .card-left-bottom {
-    bottom: 1%;
+    bottom:0;
     left: 0;
   }
 
   .card-right-top {
-    top: 15%;
+    top: 10%;
     right: 0;
   }
 
   .card-right-bottom {
     right: 0;
-    bottom: 12%;
+    bottom: 8%;
   }
 }
 
@@ -449,40 +449,107 @@
 @media (max-width: 480px) {
   .hero-title {
     font-size: 42px;
+    white-space: normal;
   }
 
   .hero-description {
     font-size: 15px;
+    margin-right: 0;
   }
 
   .hero-visual {
-    height: 650px;
+    height: 680px;
   }
 
   .hero-student {
-    width: 65%;
+    width: 68%;
     height: 72%;
   }
 
   .info-card {
-    max-width: 39%;
+    max-width: 46%;
     padding: 9px;
+    border-radius: 13px;
   }
 
   .info-card h3 {
     font-size: 11px;
+    margin-bottom: 6px;
   }
 
   .mini-feature {
     font-size: 8px;
+     margin-bottom: 6px;
+  }
+   .card-eyebrow {
+    font-size: 8px;
   }
 
-  .card-left-top,
-  .card-left-middle,
-  .card-left-bottom,
-  .card-right-top,
+  .mini-feature {
+    gap: 5px;
+    padding: 5px 0;
+    font-size: 8px;
+  }
+
+  .mini-feature svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .certificate-icon {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 8px;
+  }
+
+  .certificate-icon svg {
+    width: 22px;
+  }
+
+  .certificate-status {
+    font-size: 8px;
+    padding: 5px;
+  }
+
+  .card-right-bottom .custom-button {
+    gap: 6px;
+    padding: 6px 8px;
+    font-size: 9px;
+  }
+
+  .card-right-bottom .button-indicator {
+    width: 5px;
+    height: 5px;
+  }
+
+  .card-right-bottom .button-indicator svg {
+    width: 10px;
+    height: 10px;
+  }
+
+  .card-right-bottom .button-label-wrap {
+    padding-bottom: 3px;
+  }
+  .card-left-top{
+    top: 3%;
+    width: 39%;
+    
+  }
+  .card-left-middle{
+    top: 34%;
+    width: 39%;
+  }
+  .card-left-bottom{
+    bottom: 1%;
+    width: 39%;
+  }
+  .card-right-top{
+    top: 7%;
+    width: 39%;
+  }
   .card-right-bottom {
     width: 39%;
+     bottom: 9%;
   }
 }
 @media (max-width: 480px) {
